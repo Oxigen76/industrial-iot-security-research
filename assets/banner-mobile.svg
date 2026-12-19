@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="322" viewBox="0 0 630 322" role="img" aria-labelledby="title desc"><title id="title">Industrial IoT Security</title><desc id="desc">BSc dissertation, 2023. Industrial sensors connected to the cloud.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#07152b"/><stop offset="1" stop-color="#0b243d"/></linearGradient>
+ <radialGradient id="halo" cx="84%" cy="55%" r="47%"><stop stop-color="#093f57"/><stop offset="1" stop-color="#093f57" stop-opacity="0"/></radialGradient></defs>
+ <rect width="630" height="322" fill="url(#bg)" rx="16"/><rect width="630" height="322" fill="url(#halo)" rx="16"/>
+ <g transform="translate(320 51) scale(0.87)">
+<defs>
+<pattern id="di-dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#53c0eb" opacity=".26"/></pattern>
+<pattern id="di-mesh" width="48" height="24" patternUnits="userSpaceOnUse"><path d="M0 0 48 24M0 24 48 0" stroke="#459edb" stroke-opacity=".24" stroke-width=".7"/></pattern>
+<linearGradient id="di-roof" x2="1" y2="1"><stop stop-color="#3f95cf"/><stop offset="1" stop-color="#123764"/></linearGradient>
+<linearGradient id="di-front" x2=".3" y2="1"><stop stop-color="#0f5485"/><stop offset="1" stop-color="#092746"/></linearGradient>
+<linearGradient id="di-disc" x1="0" y1="0" x2="0.6" y2="1"><stop stop-color="#118f91"/><stop offset="1" stop-color="#093554"/></linearGradient>
+<radialGradient id="di-aura"><stop stop-color="#5dffdb" stop-opacity=".45"/><stop offset="1" stop-color="#58f9e6" stop-opacity="0"/></radialGradient>
+<g id="di-chim" stroke="#6ab6ed" stroke-width="1.2" stroke-linejoin="round">
+<path d="M0 0v-62l10 5V5Z" fill="#185982"/><path d="M10 5v-62l10-5V0Z" fill="#102e54"/><path d="M0-62l10-5 10 5-10 5Z" fill="#77c5ec"/>
+<path d="m0-49 10 5 10-5m-20 7 10 5 10-5" fill="none" stroke="#42eccb" stroke-width="3"/>
+</g>
+<g id="di-port"><circle r="22" fill="url(#di-aura)"/><circle r="7" fill="#0c495e" stroke="#50fbd8" stroke-width="1.6"/><circle r="3" fill="#a6ffe9"/></g>
+<g id="di-sensor" stroke-linejoin="round">
+<path d="M-22 0 0 11 22 0v8L0 19-22 8Z" fill="#123d65" stroke="#5a9bcf"/><path d="M-22 0 0-11 22 0 0 11Z" fill="#18527a" stroke="#6cdaee"/><path d="M-12-2 0 4 12-2v-15l-12 6-12-6Z" fill="#0a3452" stroke="#65cfef"/><path d="m-12-17 12-6 12 6-12 6Z" fill="#32a4c2" stroke="#78ebef"/>
+<path d="M0-11V4m0-21v-17" stroke="#73fae0" stroke-width="2"/><circle cy="-34" r="3.5" fill="#78ffe5"/><path d="M-7-39q-4 5 0 10m14-10q4 5 0 10m-18-14q-8 9 0 18m22-18q8 9 0 18" fill="none" stroke="#65eccc" stroke-width="1.6"/>
+</g>
+</defs>
+<rect x="6" width="364" height="270" fill="url(#di-dots)"/>
+<path d="M22 182 188 92 370 149v84l-95 37H156Z" fill="url(#di-mesh)"/>
+<g fill="none" stroke-linejoin="round" stroke-width="1.8">
+<path d="m26 182 147 72 169-82-153-75Z" stroke="#3982b6" stroke-dasharray="4 5"/>
+<path d="M57 192 130 155M196 230l-45-22m59 12 91-46 27 13 56-28M78 243l56-28m102 37 81-41 52 25M57 192l-60 30" stroke="#3adbc6"/>
+<path d="m210 130 45-22 57 29v27m-114-39V73m-42 38-58-29V54L54 76" stroke="#63e8ff" stroke-dasharray="4 4"/>
+</g>
+<path d="M77 169 178 219 281 168v12l-103 51-101-50Z" fill="#0b233f" stroke="#4aa3cd"/>
+<path d="M77 169 180 118 281 168 178 219Z" stroke="#6aaedd" fill="url(#di-front)"/>
+<path d="M82 177 178 225 276 176" stroke="#4cf7e2" stroke-width="1.7" fill="none"/>
+<use href="#di-chim" x="134" y="143"/><use href="#di-chim" x="162" y="130"/>
+<g stroke-linejoin="round" stroke="#74b6e7" stroke-width="1.1">
+<path d="M110 160v-36l27 14v-14l27 13v-14l27 14v64Z" fill="url(#di-front)"/>
+<path d="m110 124 49-24 27 14-49 24Zm27 0 49-24 27 13-49 24Zm27-1 49-24 27 14-49 24Z" fill="url(#di-roof)"/>
+<path d="M191 137 240 113v64l-49 24Z" fill="#0a2a4c"/>
+<path d="m201 196 0-29 20-10v29" fill="#061a33"/>
+<path d="m204 171 14-7m-14 13 14-7m-14 13 14-7" stroke-width="2"/>
+</g>
+<path d="m117 141 66 33m-66-22 66 33m15-39 37-18m-37 29 37-18" stroke="#62e6f8" stroke-width="5" stroke-dasharray="8 4"/>
+<g fill="#0e385a" stroke="#78d9fd" stroke-width="2.5">
+<path d="M163 75a18 18 0 0 1 4-36 30 30 0 0 1 56-6 21 21 0 0 1 10 42Z"/>
+<path d="M190 62V38m-10 10 10-10 10 10m13-8v22m-8-8 8 8 8-8" stroke-linecap="round" fill="none"/>
+</g>
+<use href="#di-sensor" x="56" y="190"/><use href="#di-sensor" x="315" y="167"/>
+<use href="#di-port" x="198" y="86"/><use href="#di-port" x="255" y="108"/><use href="#di-port" x="124" y="220"/><use href="#di-port" x="304" y="217"/>
+<g transform="translate(240 184)">
+<circle r="66" fill="url(#di-aura)"/>
+<path d="M0-45Q14-31 37-29V-4Q37 29 0 47Q-37 29-37-4V-29Q-14-31 0-45Z" stroke="#78ffe0" stroke-width="2.8" fill="url(#di-disc)"/>
+<path d="M0-36Q12-25 29-23V-3Q29 23 0 38Q-29 23-29-3V-23Q-12-25 0-36Z" fill="none" stroke="#5eefd0" stroke-opacity=".56"/>
+<path d="m-15 0 10 10 21-23" fill="none" stroke="#bbfff0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+ <g font-family="Arial,Helvetica,sans-serif"><path d="M29 49h22" stroke="#6df1d5" stroke-width="3"/><text x="61" y="55" font-size="17" class="k" font-weight="700" text-anchor="start" fill="#6df1d5" letter-spacing="1.6">BSc DISSERTATION · 2023</text><text x="27" y="123" font-size="54" class="t" font-weight="700" text-anchor="start" fill="#f5faff" letter-spacing="-2.2">Industrial IoT</text><text x="27" y="178" font-size="54" class="t" font-weight="700" text-anchor="start" fill="#f5faff" letter-spacing="-2.2">Security</text><text x="28" y="231" font-size="28" class="s" font-weight="400" text-anchor="start" fill="#b9dcf7">Edge computing and</text><text x="28" y="264" font-size="28" class="s" font-weight="400" text-anchor="start" fill="#b9dcf7">cloud swarms</text></g>
+</svg>
